@@ -1,0 +1,11 @@
+sentence-transformers>=2.2.2
+scikit-learn
+ijson
+tqdm
+psutil
+sqlite-utils
+transformers
+datasets
+accelerate
+# For conda install of pytorch + faiss-gpu prefer environment.yml; if using pip, follow PyTorch's official wheel index for CUDA 12.x
+# torch and torchvision pip wheels should be installed per https://download.pytorch.org/whl/cu121

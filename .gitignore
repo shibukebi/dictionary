@@ -1,0 +1,41 @@
+# OS / editor
+.DS_Store
+.env
+.venv/
+.trae/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Logs / runtime
+*.log
+*.pid
+
+# Large local artifacts
+models/
+cache_indices/
+output/
+OMOP_data/
+omop_synthea/
+*.db
+*.pkl
+*.dat
+*.index
+*.faiss
+*.faiss_*
+
+# Raw / generated data (kept local, not committed)
+INPUT/*
+!INPUT/README.md
+
+dictionaries/*
+!dictionaries/README.md
+
+procedure_result/*
+!procedure_result/README.md
+
+alignment_results*.csv
+alignment_results*.xlsx
+icd10cn_*.csv
+*.jsonl
+*.parquet

@@ -1,0 +1,23 @@
+name: mdd
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - pytorch
+  - pytorch-cuda=12.1
+  - faiss-gpu
+  - cudatoolkit=12.1
+  - pip:
+    - sentence-transformers>=2.2.2
+    - scikit-learn
+    - ijson
+    - tqdm
+    - psutil
+    - sqlite-utils
+    - transformers
+    - datasets
+    - accelerate
