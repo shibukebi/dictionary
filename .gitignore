@@ -36,6 +36,7 @@ procedure_result/*
 
 alignment_results*.csv
 alignment_results*.xlsx
+!alignment_results_no_translation1.0.csv
 icd10cn_*.csv
 *.jsonl
 *.parquet
